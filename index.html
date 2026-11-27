@@ -1,21 +1,208 @@
-<!doctype html>
-<html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mary Hardy — Digital Marketing Expert</title>
-    <meta name="description" content="Responsive portfolio, digital marketing services, recent works, client testimonials, and blog for Mary Hardy." />
-    <meta property="og:title" content="Mary Hardy — Digital Marketing Expert" />
-    <meta property="og:description" content="Responsive portfolio, digital marketing services, recent works, client testimonials, and blog for Mary Hardy." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  </head>
-  <body class="bg-white text-[#334155] antialiased selection:bg-[#ff9642]/20 selection:text-[#0e1d4f]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CREATIVE IMTIAZ – MD Imtiaz Khan</title>
+<meta name="description" content="MD Imtiaz Khan – Digital Marketer, Web Developer & Creative Editor. Turning Ideas Into Digital Excellence.">
+<style>
+:root{--ink:#111;--mut:#777;--line:#e5e5e5;--soft:#f5f5f5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section{padding:90px 0}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);font-weight:600;display:block;margin-bottom:10px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,48px)}
+.btn{display:inline-block;padding:13px 26px;border-radius:50px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-weight:600;font-size:14px;margin:6px 6px 6px 0;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn:hover{opacity:.85}
+header{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:17px}
+.logo small{display:block;font-size:10px;color:var(--mut);letter-spacing:.2em;font-weight:600}
+.menu{display:flex;gap:24px;list-style:none;font-size:14px;font-weight:600}
+@media(max-width:820px){.menu{display:none}}
+.hero{padding:70px 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(44px,6.5vw,80px);font-weight:800}
+.hero .role{font-size:18px;font-weight:600;margin:14px 0 8px}
+.hero .tag{color:#333;font-size:17px;margin-bottom:10px}
+.hero .sub{color:var(--mut);max-width:520px}
+.photo{width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:20px;background:linear-gradient(160deg,#e9e9e9,#cfcfcf);display:block;margin:auto}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-grid>div:last-child{order:-1}.btn{margin:6px}}
+.stats{background:#111;color:#fff;padding:60px 0}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat-grid b{display:block;font-size:52px;font-weight:800;line-height:1}
+.stat-grid span{font-size:13px;color:#bbb;letter-spacing:.08em}
+@media(max-width:620px){.stat-grid{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.card .n{font-size:12px;color:var(--mut);font-weight:700}
+.card h3{font-size:17px;margin:26px 0 0}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about p{color:#333;margin-bottom:16px}
+.roles{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.roles span{background:var(--soft);padding:9px 16px;border-radius:50px;font-size:14px;font-weight:600}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:34px}}
+.work{background:var(--soft)}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.ph{aspect-ratio:4/3;border-radius:14px;background:repeating-linear-gradient(45deg,#ececec,#ececec 10px,#e2e2e2 10px,#e2e2e2 20px);display:grid;place-items:center;color:#888;font-size:13px}
+.work-grid p{font-size:13px;color:var(--mut);margin-top:8px}
+@media(max-width:820px){.work-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.work-grid{grid-template-columns:1fr}}
+.rev-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.rev{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--soft)}
+.rev p{color:#555;margin-bottom:12px}
+@media(max-width:700px){.rev-grid{grid-template-columns:1fr}}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:700;cursor:pointer;font-size:16px}
+.faq p{color:#555;margin-top:10px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+form{display:grid;gap:12px;border:1px solid var(--line);border-radius:18px;padding:28px}
+input,textarea{font:inherit;padding:13px 15px;border:1px solid var(--line);border-radius:12px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.ok{display:none;color:#0a7a3d;font-weight:600}
+.ok.show{display:block}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+footer{background:#111;color:#bbb;padding:50px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer b{color:#fff}
+</style>
+</head>
+<body>
 
+<header>
+ <div class="wrap nav">
+  <a href="#home" class="logo">CREATIVE IMTIAZ<small>CREATIVITY MEETS TECHNOLOGY</small></a>
+  <ul class="menu">
+   <li><a href="#about">About</a></li>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#work">Portfolio</a></li>
+   <li><a href="#reviews">Testimonials</a></li>
+   <li><a href="#faq">FAQ</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn" href="#contact" style="margin:0">Hire Me</a>
+ </div>
+</header>
+
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="kicker">Hello, I'm</span>
+   <h1>MD Imtiaz Khan</h1>
+   <div class="role">Digital Marketer · Web Developer · Creative Editor</div>
+   <p class="tag"><strong>Turning Ideas Into Digital Excellence.</strong></p>
+   <p class="sub">I help businesses grow through modern website development, strategic digital marketing, and creative visual solutions.</p>
+   <div style="margin-top:28px">
+    <a class="btn" href="#contact">Hire Me</a>
+    <a class="btn ghost" href="#work">View My Work</a>
+    <a class="btn ghost" href="#">Download CV</a>
+   </div>
+  </div>
+  <div><img class="photo" src="images/profile.jpg" alt="MD Imtiaz Khan"></div>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="wrap stat-grid">
+  <div><b>1</b><span>YEAR OF EXPERIENCE</span></div>
+  <div><b>20+</b><span>COMPLETED PROJECTS</span></div>
+  <div><b>3</b><span>PROFESSIONAL ROLES</span></div>
+ </div>
+</section>
+
+<section id="about"><div class="wrap about">
+ <div>
+  <span class="kicker">About me</span>
+  <h2>Creativity meets technology.</h2>
+ </div>
+ <div>
+  <p>I'm MD IMTIAZ KHAN, a Digital Marketer, Web Developer, and Creative Editor with 1 year of experience and 20+ projects.</p>
+  <p>I specialize in building modern websites, developing digital marketing strategies, and creating engaging visual content that helps businesses establish a strong digital presence.</p>
+  <p>My goal is to combine creativity, technology, and strategy to deliver meaningful digital experiences.</p>
+  <div class="roles"><span>Digital Marketer</span><span>Web Developer</span><span>Creative Editor</span></div>
+  <p><a href="mailto:mdimtiazkhan.official@gmail.com"><strong>mdimtiazkhan.official@gmail.com</strong></a><br><a href="tel:+8801533975029">+880 1533-975029</a></p>
+ </div>
+</div></section>
+
+<section id="services" style="padding-top:20px"><div class="wrap">
+ <span class="kicker">Services</span>
+ <h2>What I do</h2>
+ <div class="grid">
+  <div class="card"><span class="n">01</span><h3>Digital Marketing</h3></div>
+  <div class="card"><span class="n">02</span><h3>Social Media Marketing</h3></div>
+  <div class="card"><span class="n">03</span><h3>Facebook &amp; Instagram Advertising</h3></div>
+  <div class="card"><span class="n">04</span><h3>Website Design &amp; Development</h3></div>
+  <div class="card"><span class="n">05</span><h3>E-commerce Website Development</h3></div>
+  <div class="card"><span class="n">06</span><h3>Graphic Design</h3></div>
+  <div class="card"><span class="n">07</span><h3>Video Editing</h3></div>
+  <div class="card"><span class="n">08</span><h3>Brand Identity &amp; Creative Design</h3></div>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <span class="kicker">Portfolio</span>
+ <h2>Selected work</h2>
+ <div class="work-grid">
+  <div><div class="ph">Website project image</div><p>Website Projects · title to be added</p></div>
+  <div><div class="ph">Campaign image</div><p>Digital Marketing · title to be added</p></div>
+  <div><div class="ph">Design image</div><p>Graphic Design · title to be added</p></div>
+  <div><div class="ph">Video thumbnail</div><p>Video Editing · title to be added</p></div>
+  <div><div class="ph">Brand image</div><p>Branding · title to be added</p></div>
+  <div><div class="ph">Ecommerce image</div><p>E-commerce · title to be added</p></div>
+ </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+ <span class="kicker">Testimonials</span>
+ <h2>Client feedback</h2>
+ <div class="rev-grid">
+  <div class="rev"><p>Client review will be added here.</p><strong>Client name</strong></div>
+  <div class="rev"><p>Client review will be added here.</p><strong>Client name</strong></div>
+ </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap">
+ <span class="kicker">FAQ</span>
+ <h2>Common questions</h2>
+ <div class="faq" style="margin-top:30px">
+  <details open><summary>How do I start a project?</summary><p>Send a message through the contact form or WhatsApp. We'll discuss your goals and the best approach.</p></details>
+  <details><summary>What services do you offer?</summary><p>Digital marketing, social media and Facebook/Instagram ads, website and e-commerce development, graphic design, video editing, and brand identity.</p></details>
+  <details><summary>How long does a website take?</summary><p>It depends on the size and features. A timeline will be shared after we review your requirements.</p></details>
+  <details><summary>Do you work with clients outside Bangladesh?</summary><p>Yes. Projects are handled online, so location is not a barrier.</p></details>
+ </div>
+</div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap contact">
+ <div>
+  <span class="kicker">Contact</span>
+  <h2>Let's build something great.</h2>
+  <p style="color:#555;margin:16px 0">Tell me about your project and I'll get back to you soon.</p>
+  <p><a href="mailto:mdimtiazkhan.official@gmail.com"><strong>mdimtiazkhan.official@gmail.com</strong></a><br><a href="https://www.facebook.com/creative.Imtiaz" target="_blank" rel="noopener">facebook.com/creative.Imtiaz</a></p>
+ </div>
+ <form id="cf">
+  <input required placeholder="Your name">
+  <input required type="email" placeholder="you@example.com">
+  <textarea required placeholder="Tell me about your project"></textarea>
+  <button class="btn" type="submit" style="margin:0">Send message</button>
+  <div class="ok" id="ok">Thank you! Your message has been noted.</div>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>CREATIVE IMTIAZ</b><br>Creativity Meets Technology.</div>
+ <div>© 2026 MD Imtiaz Khan · mdimtiazkhan.official@gmail.com · +8801533975029</div>
+</div></footer>
+
+<script>
+document.getElementById('cf').onsubmit=function(e){e.preventDefault();document.getElementById('ok').classList.add('show');this.reset();};
+</script>
+</body>
+</html>
